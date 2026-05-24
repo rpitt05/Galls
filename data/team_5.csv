@@ -1,0 +1,49 @@
+Collector Name,Date Collected,Field Sample Collection ID ,iNat Number for Gall Observation,Isolation ID,iNat Number for Tree Observation,Latitude,Longitude,iNaturalist Fungal Observation Link,Plant/Animal Sample Description ,Fungal Isolate ID,DNA exctraction ID,CHECK,PCR?,,Final subculture
+,,,,,,,,,,,,,,,
+Jacquelynn Repp,9/16/2025,5.4,319839081,5_04,319841225,42.08098,-75.96346,https://www.inaturalist.org/observations/329336361,Kapello ,5_04_K.1,5.01,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/319751604,Kapello ,5_04_K.2,5.02,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329336363,Gall Body,5_04_B.1,,FALSE,FALSE,TRUE,FALSE
+Brieahna Wilson,9/10/2025,5.1,319372940,5_01,329338885,42.08147,-75.961783,https://www.inaturalist.org/observations/319751652,Gall Body,5_01_B.1,5.39,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/319751636,Gall Body,5_01_B.2,5.35,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329336808,Kapello ,5_01_K.1,5.03,TRUE,TRUE,TRUE,FALSE
+Jacquelynn Repp,9/16/2025,5.5,319840350,5_05,319841929,42.07976,-75.96556,https://www.inaturalist.org/observations/329336811,Kapello ,5_05_B.1,5.04,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329336810,Kapello ,5_05_K.1,5.05,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329336809,Kapello ,5_05_K.2,5.42,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329340741,Kapello ,5_05_K.3,5.38,TRUE,TRUE,TRUE,FALSE
+Caleb Binnie,9/16/2025,5.3,314800748,5_03,319367421,42.082028,-75.963517,https://www.inaturalist.org/observations/329340545,Gall Body,5_03_B.1,5.36,TRUE,TRUE,TRUE,FALSE
+Margaret Hines,9/10/2025,5.2,319361314,5_06,319361314,42.081622,-75.963028,https://www.inaturalist.org/observations/329337527,Kapello ,5_06_K.1,5.06,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329340475,gall body,5_06_B.1,,FALSE,FALSE,TRUE,TRUE
+Margaret Hines,9/10/2025,5.2,319372385,5_02,319361314,42.081622,-75.963028,https://www.inaturalist.org/observations/329337528,Kapello ,5_02_K.1,5.07,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329337529,Gall Body,5_02_B.1,5.08,TRUE,TRUE,TRUE,TRUE
+Ryan Kuhn,9/15/2025,3.13,314216052,5_07,319369215,42.09233,-75.96863,https://www.inaturalist.org/observations/319368337,Kapello ,5_07_K.1,5.09,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329340776,Kapello ,5_07_K.2,5.10,TRUE,TRUE,TRUE,TRUE
+Ryan Kuhn,9/15/2025,3.13,319366880,5_08,319369215,42.09233,-75.96863,https://www.inaturalist.org/observations/329337857,Kapello ,5_08_K.1,5.11,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/319368404,Kapello ,5_08_K.2,5.12,TRUE,TRUE,TRUE,FALSE
+Aszaria Cooper,9/10/2025,3.2,319368265,5_09,319368880,42.08201,-75.96707,https://www.inaturalist.org/observations/329337855,Gall Body,5_09_B.1,5.13,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/319751576,Kapello ,5_09_K.1,5.14,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/319368147,Kapello ,5_09_K.2,5.15,TRUE,TRUE,TRUE,TRUE
+Aszaria Cooper,9/10/2025,3.2,319368880,5_10,319368880,42.08201,-75.96707,https://www.inaturalist.org/observations/329335554,Gall Body,5_10_B.1,5.16,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329335552,Kapello ,5_10_K.1,5.17,TRUE,TRUE,TRUE,FALSE
+Aszaria Cooper,9/10/2025,3.2,319369215,5_11,319368880,42.08201,-75.96707,https://www.inaturalist.org/observations/329340689,Kapello ,5_11_K.1,5.18,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329335551,Kapello ,5_11_K.2,5.19,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329340791,Gall Body,5_11_B.1,5.37,TRUE,TRUE,TRUE,FALSE
+Rahcel Pitt,9/11/2025,0.3,313928279,5_12,313928121,42.0895305,-75.97291667,https://www.inaturalist.org/observations/329335550,Kapello ,5_12_K.1,5.20,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329335549,Kapello ,5_12_K.2,5.21,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329340665,Gall Body,5_12_B.1,5.43,TRUE,TRUE,TRUE,FALSE
+Rahcel Pitt,9/11/2025,0.3,313928279,5_13,313928121,42.0895305,-75.97291667,https://www.inaturalist.org/observations/319368247,Kapello ,5_13_K.1,5.22,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/319751621,Kapello ,5_13_K.2,5.23,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329335548,Gall Body,5_13_B.1,5.24,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334794,gall leaf,5_GL.01,5.25,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334793,gall leaf,5_GL.02,5.26,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334792,gall leaf,5_GL.03,5.27,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334790,gall leaf,5_GL.04,5.41,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334788,gall leaf,5_GL.05,5.28,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334789,gall leaf,5_GL.06,5.29,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334787,control leaf,5_NL.01,5.30,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334786,control leaf,5_NL.02,5.31,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334785,control leaf,5_NL.03,5.40,TRUE,TRUE,TRUE,TRUE
+,,,,,,,,https://www.inaturalist.org/observations/329334784,control leaf,5_NL.04,5.32,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334783,control leaf,5_NL.05,5.33,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,https://www.inaturalist.org/observations/329334782,control leaf,5_NL.06,5.34,TRUE,TRUE,TRUE,FALSE
+,,,,,,,,,,,,43,43,45,19
+,,,,,,,,,,,,2,2,0,26

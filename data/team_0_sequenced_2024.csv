@@ -1,0 +1,34 @@
+id,host,sequence_id,species,accession,phylum,class,order,family,genus
+Gall_08.5,Capello; K. rileyi,G_10,Diplodia sp.,KF500478.1,ascomycota,dothideomycetes,botryosphaerisales,botryosphaeriaceae,diplodia
+Gall_08.8,Capello; K. rileyi,G_11,Diplodia sp.,KF500478.1,ascomycota,dothideomycetes,botryosphaerisales,botryosphaeriaceae,diplodia
+Gall_02.5,Capello; K. rileyi,G_2,Microsphaeropsis olivacea,OP510127.1,ascomycota,dothideomycetes,pleosporales,didymosphaeraceae,microsphaeropsis
+Gall_03.6,Capello; K. rileyi,G_3,Pithomyces sp.,OM106412.1,ascomycota,dothideomycetes,pleosporales,pleosporaceae,pithomyces
+Gall_06.4,Capello; K. rileyi,G_4,Didymosphaeriaceae sp.,MZ423584.1,ascomycota,dothideomycetes,pleosporales,didymosphaeraceae,
+Gall_05.3,Capello; K. rileyi,G_5,Pineophora cinerea,MW505970.1,basidiomycota,agaricomycetes,russulales,peniophoraceae,pineophora
+Gall_06.8,Capello; K. rileyi,G_6,Pithomyces sp.,OM106415.1,ascomycota,dothideomycetes,pleosporales,pleosporaceae,pithomyces
+Gall_07.4,Capello; K. rileyi,G_8,Trichoderma reesei,KX664409.1,ascomycota,sordariomycetes,hypocreales,hypocreaceae,trichoderma
+Gall_07.5,Capello; K. rileyi,G_9,Trichoderma reesei,KX664333.1,ascomycota,sordariomycetes,hypocreales,hypocreaceae,trichoderma
+Gall_06.6,Gall body; K. rileyi,G_25,Aureobasidium pullulans,KX641941.1,ascomycota,dothideomycetes,dothideales,dothioraceae,aureobasidium
+Gall_07.1,Gall body; K. rileyi,G_26,Didymosphaeriaceae,HM122902.1,ascomycota,dothideomycetes,pleosporales,didymosphaeraceae,
+Gall_07.2,Gall body; K. rileyi,G_27,Trichoderma reesei,OR355709.1,ascomycota,sordariomycetes,hypocreales,hypocreaceae,trichoderma
+Gall_08.1,Gall body; K. rileyi,G_28,Diplodia sp.,KF500478.1,ascomycota,dothideomycetes,botryosphaerisales,botryosphaeriaceae,diplodia
+Gall_01_G.2,Galled leaf; Q. rubra,G_12,Daldinia pyrenaica,KY610413.1,ascomycota,sordariomycetes,xlariales,hypoxylaceae,daldinia
+Gall_01_G.3,Galled leaf; Q. rubra,G_13,Coprinellus disseminatus,PQ653051.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_G.4,Galled leaf; Q. rubra,G_14,Coprinellus micaceus,MT644910.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_G.6,Galled leaf; Q. rubra,G_15,Coprinellus micaceus,PQ641293.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_G.7,Galled leaf; Q. rubra,G_16,Coprinellus disseminatus,PQ653051.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_G.9,Galled leaf; Q. rubra,G_18,Daldinia sp.,MF943049.1,ascomycota,sordariomycetes,xlariales,hypoxylaceae,daldinia
+Gall_01_G.10,Galled leaf; Q. rubra,G_19,Pleosporales sp.,MW646445.1,ascomycota,dothideomycetes,pleosporales,,
+Gall_01_G.11,Galled leaf; Q. rubra,G_20,Daldinia pyrenaica,KY610413.1,ascomycota,sordariomycetes,xlariales,hypoxylaceae,daldinia
+Gall_01_G.12,Galled leaf; Q. rubra,G_21,Aplosporella aquifolli,JX681068.1,ascomycota,dothideomycetes,botryosphaerisales,botryosphaeriaceae,aplosporella
+Gall_01_G.14,Galled leaf; Q. rubra,G_23,Aplosporella aquifolli,JX681068.1,ascomycota,dothideomycetes,botryosphaerisales,botryosphaeriaceae,aplosporella
+Gall_01_NG.2,Not Galled leaf; Q. rubra,G_30,Coprinellus micaceus,MT644910.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_NG.4,Not Galled leaf; Q. rubra,G_31,Trichoderma simmonsii,OQ534542.1,ascomycota,sordariomycetes,hypocreales,hypocreaceae,trichoderma
+Gall_01_NG.6,Not Galled leaf; Q. rubra,G_32,Coprinellus micaceus,OL957164.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_NG.7,Not Galled leaf; Q. rubra,G_33,Diaporthe sp. ,LN890309.1,ascomycota,sordariomycetes,diaporthales,diaporthaceae,diaporthe
+Gall_01_NG.14,Not Galled leaf; Q. rubra,G_39,Daldinia sp.,KU683757.1,ascomycota,sordariomycetes,xlariales,hypoxylaceae,daldinia
+Gall_01_NG.8,Not Galled leaf; Q. rubra,G_34,Aureobasidium sp.,KX641952.1,ascomycota,dothideomycetes,dothideales,dothioraceae,aureobasidium
+Gall_01_NG.9,Not Galled leaf; Q. rubra,G_35,Coprinellus micaceus,KC176281.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_NG.10,Not Galled leaf; Q. rubra,G_36,Coprinellus sp.,KR016840.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_NG.11,Not Galled leaf; Q. rubra,G_37,Coprinellus micaceus,KC176281.1,basidiomycota,agaricomycetes,agaricales,psathyrellaceae,coprinellus
+Gall_01_NG.12,Not Galled leaf; Q. rubra,G_38,Daldinia sp.,KU683757.1,ascomycota,sordariomycetes,xlariales,hypoxylaceae,daldinia

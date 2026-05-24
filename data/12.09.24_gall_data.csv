@@ -1,0 +1,19 @@
+Host substrate,Original ID,PCR ID,Species ID,Accession #,% Identity,QC
+Capello; K. rileyi,Gall_08.5,G_10.1,Diplodia sp.,KF500478.1,99.82%,98%
+Capello; K. rileyi,Gall_05.3,G_5.1,Pineophora cinerea,MW505970.1,99.83%,100%
+Capello; K. rileyi,Gall_06.8,G_6.1,Pithomyces sp.,OM106415.1,99.83%,99%
+Capello; K. rileyi,Gall_07.5,G_9.1,Trichoderma reesei,KX664333.1,99.91%,100%
+Gall body; K. rileyi,Gall_07.1,G_26.1,Didymosphaeriaceae,HM122902.1,99.82%,99%
+Gall body; K. rileyi,Gall_07.2,G_27.1,Trichoderma reesei,OR355709.1,100%,100%
+Gall body; K. rileyi,Gall_08.1,G_28.1,Diplodia sp.,KF500478.1,100%,99%
+Galled leaf; Q. rubra,Gall_01_G.2,G_12.1,Daldinia pyrenaica,KY610413.1,99.73%,100%
+Galled leaf; Q. rubra,Gall_01_G.4,G_14.1,Coprinellus micaceus,MT644910.1,99.84%,100%
+Galled leaf; Q. rubra,Gall_01_G.10,G_19.1,Pleosporales sp.,MW646445.1,99.73%,99%
+Galled leaf; Q. rubra,Gall_01_G.11,G_20.1,Daldinia pyrenaica,KY610413.1,99.27%,100%
+Not Galled leaf; Q. rubra,Gall_01_NG.12,G_38.1,Daldinia sp.,KU683757.1,99.91%,97%
+Not Galled leaf; Q. rubra,Gall_01_NG.11,G_37.1,Coprinellus micaceus,KC176281.1,99.92%,100%
+Not Galled leaf; Q. rubra,Gall_01_NG.10,G_36.1,Coprinellus sp.,KR016840.1,96.21%,100%
+Not Galled leaf; Q. rubra,Gall_01_NG.8,G_34.1,Aureobasidium sp.,KX641952.1,100.00%,97%
+Not Galled leaf; Q. rubra,Gall_01_NG.6,G_32.1,Coprinellus micaceus,OL957164.1,99.92%,100%
+Not Galled leaf; Q. rubra,Gall_01_NG.2,G_30.1,Coprinellus micaceus,MT644910.1,99.76%,100%
+Gall body; K. rileyi,Gall_06.6,G_25.1,Aureobasidium pullulans,KX641941.1,100.00%,100%
